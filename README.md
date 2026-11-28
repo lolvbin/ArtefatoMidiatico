@@ -14,10 +14,10 @@ A pesquisa comprova que nenhuma ferramenta automatizada é autossuficiente isola
 
 ## 🎨 Artefatos do Projeto & Links Oficiais
 
-* 🔗 **Repositório Oficial no GitHub:** https://github.com/lolvbin/ArtigoAcademico
-* 🌐 **Página Web do Projeto (GitHub Pages):** https://lolvbin.github.io/ArtigoAcademico/
+* 🔗 **Repositório Oficial no GitHub:** https://github.com/lolvbin/ArtefatoMidiatico
+* 🌐 **Página Web do Projeto (GitHub Pages):** https://lolvbin.github.io/ArtefatoMidiatico/
 * 🎮 **Simulador Vulnerável vs. Protegido (Figma):** https://www.figma.com/proto/MV4X1ANFFYuwt0aEzZkyZk/Simulador-Vulenr%C3%A1vel-x-Protegido?node-id=6-18&starting-point-node-id=6%3A18&t=GYBygxM1BuEB1bXx-1
-* 📄 **Manuscrito Acadêmico Final:** `docs/ArtigoSegurancaWeb.pdf`
+* 📄 **Manuscrito Acadêmico Final:** `docs/ArtigoSegurancaWeb.pdf` (e versão `.docx`)
 * 📊 **Infográfico Modular de Defesa Cibernética:** `artefatos/infografico/Horizontal_Infografico.pdf`
 * 🖼️ **Banner Oficial ExpoUNA (90×120 cm):** `artefatos/banner-expouna/banner_A3_artigo-finalized.pdf`
 * 🎬 **Vídeo Demonstrativo (QR Code):** Vídeo interativo de 3m25s narrado via IA (ElevenLabs) e editado no CapCut.
@@ -97,6 +97,7 @@ Em atendimento às diretrizes institucionais e aos princípios de integridade ac
 ├── LICENSE                              # Licença MIT
 ├── docs/                                # Documentação e Manuscrito Acadêmico
 │   ├── ArtigoSegurancaWeb.pdf           # Artigo Final em PDF
+│   ├── ArtigoSegurancaWeb.docx          # Artigo Final editável em Word
 │   ├── relatorio_final_uchub.pdf        # Relatório da UC HUB preenchido
 │   ├── canvas_uchub.docx                # Canvas do Projeto UC HUB
 │   └── pre_projeto_uchub.docx           # Documento do Pré-Projeto
