@@ -1,1 +1,1 @@
-https://www.figma.com/design/blNJ4xqsbho9JUpfMS801X/Artefato-Midiatico---Artigo?node-id=0-1&t=9wUlDktdX0OKNt05-1
+https://www.figma.com/proto/MV4X1ANFFYuwt0aEzZkyZk/Simulador-Vulenr%C3%A1vel-x-Protegido?node-id=6-18&starting-point-node-id=6%3A18&t=GYBygxM1BuEB1bXx-1
