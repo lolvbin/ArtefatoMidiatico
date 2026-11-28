@@ -20,7 +20,7 @@ A pesquisa comprova que nenhuma ferramenta automatizada é autossuficiente isola
 * 📄 **Manuscrito Acadêmico Final:** `docs/artigo_seguranca_web-v13.pdf` (e versão `.docx`)
 * 📊 **Infográfico Modular de Defesa Cibernética:** `artefatos/infografico/Horizontal_Infografico.pdf`
 * 🖼️ **Banner Oficial ExpoUNA (90×120 cm):** `artefatos/banner-expouna/banner_A3_artigo-finalized.pdf`
-* 🎬 **Vídeo Demonstrativo (QR Code):** Vídeo interativo de 3m25s narrado via IA (ElevenLabs) e editado no CapCut. Roteiro e QR Code em `media/`.
+* 🎬 **Vídeo Demonstrativo (QR Code):** Vídeo interativo de 3m25s narrado via IA (ElevenLabs) e editado no CapCut.
 
 ---
 
@@ -101,25 +101,13 @@ Em atendimento às diretrizes institucionais e aos princípios de integridade ac
 │   ├── relatorio_final_uchub.docx       # Relatório da UC HUB preenchido
 │   ├── canvas_uchub.docx                # Canvas do Projeto UC HUB
 │   └── pre_projeto_uchub.docx           # Documento do Pré-Projeto
-├── artefatos/                           # Artefatos Midiáticos e Visuais
-│   ├── simulador-figma/                 # Protótipo no Figma
-│   │   └── tela_simulador.png           # Captura da Interface (Figura 2)
-│   ├── infografico/                     # Infográfico Modular de Defesa
-│   │   └── Horizontal_Infografico.pdf   # Infográfico em PDF (3 colunas)
-│   └── banner-expouna/                  # Banner de Exposição (90x120cm)
-│       └── banner_A3_artigo-finalized.pdf # Poster impresso com QR Code
-├── engenharia-software/                 # Diagramas UML e Especificação
-│   ├── requisitos_funcionais_e_nao.png  # Tabela de Requisitos (RF/RNF)
-│   ├── Diagrama_CasoDeUso.pdf           # Diagrama de Casos de Uso UML
-│   └── Diagrama_de_Classe.pdf           # Diagrama de Classes UML
-├── media/                               # Recursos Multimídia e Demonstração
-│   ├── script_narracao_elevenlabs.txt   # Roteiro de narração por IA (3m25s)
-│   └── qr_code_video.png                # Imagem do QR Code funcional
-└── checkpoints/                         # Evidências dos Pontos de Verificação
-    ├── Pontos_Verificação_P1.png        # Checkpoint P1
-    ├── Pontos_Verificação_P2.png        # Checkpoint P2
-    ├── Pontos_de_Verificação_PF.png     # Checkpoint PF
-    └── print_kanban_atualizado.png      # Quadro Kanban Final
+└── artefatos/                           # Artefatos Midiáticos e Visuais
+    ├── simulador-figma/                 # Protótipo no Figma
+    │   └── tela_simulador.png           # Captura da Interface (Figura 2)
+    ├── infografico/                     # Infográfico Modular de Defesa
+    │   └── Horizontal_Infografico.pdf   # Infográfico em PDF (3 colunas)
+    └── banner-expouna/                  # Banner de Exposição (90x120cm)
+        └── banner_A3_artigo-finalized.pdf # Poster impresso com QR Code
 ```
 
 ---
