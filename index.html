@@ -3,16 +3,131 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Visualizador de Documento</title>
+  <title>Segurança de Dados no Desenvolvimento Web — Artefato Midiático</title>
+  <meta name="description" content="Protótipo, infográfico e artigo sobre testes SAST/DAST e segurança de dados no desenvolvimento web.">
   <style>
+    :root {
+      --bg: #0f1419;
+      --card: #171e26;
+      --text: #e6edf3;
+      --muted: #8b98a5;
+      --accent: #3fb6a8;
+      --border: #263140;
+    }
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    body, html { width: 100%; height: 100%; overflow: hidden; }
-    iframe { width: 100%; height: 100vh; border: none; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header, section, footer {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+    header { padding-bottom: 16px; }
+    h1 { font-size: clamp(1.6rem, 4vw, 2.4rem); line-height: 1.25; }
+    h2 { font-size: 1.5rem; margin-bottom: 8px; }
+    p.lead { color: var(--muted); margin-top: 12px; max-width: 70ch; }
+    nav { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 24px; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    nav a:hover { text-decoration: underline; }
+    section { border-top: 1px solid var(--border); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      margin-top: 20px;
+    }
+    .card img { display: block; width: 100%; height: auto; }
+    .viewer { width: 100%; border: 0; background: #fff; }
+    .viewer.infografico { height: 70vh; min-height: 420px; }
+    .viewer.artigo { height: 85vh; min-height: 520px; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 16px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #06201d;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .btn.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+    .btn:hover { filter: brightness(1.1); }
+    footer { color: var(--muted); font-size: .9rem; border-top: 1px solid var(--border); }
+    iframe p { padding: 16px; color: #111; }
   </style>
 </head>
 <body>
-  <iframe src="artefatoMidiatico/EsbocoInfograficoFinal.pdf" type="application/pdf">
-    <p>Seu navegador não suporta a visualização. <a href="artefatoMidiatico/EsbocoInfograficoFinal.pdf">Clique aqui para baixar o PDF</a>.</p>
-  </iframe>
+
+  <header>
+    <h1>Processos de Testes de Software para o Desenvolvimento Web: Conceitos Básicos sobre Segurança dos Dados</h1>
+    <p class="lead">
+      Artefato midiático e artigo acadêmico sobre a aplicação conjunta de testes estáticos (SAST)
+      e dinâmicos (DAST) no ciclo de desenvolvimento seguro.
+    </p>
+    <nav>
+      <a href="#simulador">Protótipo</a>
+      <a href="#infografico">Infográfico</a>
+      <a href="#artigo">Artigo</a>
+    </nav>
+  </header>
+
+  <section id="simulador">
+    <h2>Protótipo no Figma</h2>
+    <p class="lead">Tela do simulador de vulnerabilidades desenvolvido para o projeto.</p>
+    <div class="card">
+      <img src="artefatos/simulador-figma/tela_simulador.png"
+           alt="Captura de tela do protótipo do simulador no Figma" loading="lazy">
+    </div>
+    <div class="actions">
+      <a class="btn" href="https://www.figma.com/design/blNJ4xqsbho9JUpfMS801X/Artefato-Midiatico---Artigo?node-id=0-1&amp;t=9wUlDktdX0OKNt05-1"
+         target="_blank" rel="noopener">Abrir no Figma</a>
+    </div>
+  </section>
+
+  <section id="infografico">
+    <h2>Infográfico Modular de Defesa</h2>
+    <p class="lead">Ameaça, nível de teste com ferramenta e contramedida técnica, em três passos por vulnerabilidade.</p>
+    <div class="card">
+      <iframe class="viewer infografico"
+              src="artefatos/infografico/Horizontal_Infografico.pdf#view=FitH"
+              title="Infográfico Modular de Defesa" loading="lazy">
+        <p>Seu navegador não exibe PDF.
+           <a href="artefatos/infografico/Horizontal_Infografico.pdf">Baixar o infográfico</a>.</p>
+      </iframe>
+    </div>
+    <div class="actions">
+      <a class="btn secondary" href="artefatos/infografico/Horizontal_Infografico.pdf"
+         target="_blank" rel="noopener">Abrir em nova aba</a>
+    </div>
+  </section>
+
+  <section id="artigo">
+    <h2>Artigo Acadêmico</h2>
+    <p class="lead">Versão final do manuscrito.</p>
+    <div class="card">
+      <iframe class="viewer artigo"
+              src="docs/artigo_seguranca_web-v13.pdf#view=FitH"
+              title="Artigo acadêmico" loading="lazy">
+        <p>Seu navegador não exibe PDF.
+           <a href="docs/artigo_seguranca_web-v13.pdf">Baixar o artigo</a>.</p>
+      </iframe>
+    </div>
+    <div class="actions">
+      <a class="btn secondary" href="docs/artigo_seguranca_web-v13.pdf"
+         target="_blank" rel="noopener">Abrir em nova aba</a>
+      <a class="btn secondary" href="docs/artigo_seguranca_web-v13.docx" download>Baixar .docx</a>
+    </div>
+  </section>
+
+  <footer>
+    Centro Universitário UNA — Campus Belo Horizonte / Ânima Hub · Orientador: Prof. Junio Soares Dias
+  </footer>
+
 </body>
 </html>
